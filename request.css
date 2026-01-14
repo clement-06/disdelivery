@@ -1,0 +1,130 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f5f7fa;
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #0a1f44;
+}
+
+.logo {
+    color: #fff;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 20px;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #ffcc00;
+}
+
+
+/* Request Hero */
+.request-hero {
+    height: 50vh;
+    background: linear-gradient(rgba(10,31,68,0.85), rgba(10,31,68,0.85)), url("../images/request-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.request-hero-content h1 {
+    color: #fff;
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.request-hero-content p {
+    color: #ddd;
+    font-size: 18px;
+}
+
+/* Request Section */
+.request-section {
+    padding: 60px 40px;
+    background-color: #f5f7fa;
+}
+
+.request-container {
+    max-width: 700px;
+    margin: auto;
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.request-container h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #0a1f44;
+}
+
+/* Form */
+.request-form .form-group {
+    margin-bottom: 20px;
+}
+
+.request-form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #333;
+}
+
+.request-form input,
+.request-form select,
+.request-form textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 14px;
+}
+
+.request-form input:focus,
+.request-form select:focus,
+.request-form textarea:focus {
+    border-color: #0a1f44;
+}
+
+
+.footer {
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
